@@ -32,13 +32,11 @@ def generate_launch_description():
     rviz = Node(
         package='rviz2',
         executable='rviz2',
-        #parameters=[{'use_sim_time': use_sim_time}],
         output='screen'
     )
 
     return LaunchDescription([
         DeclareLaunchArgument('use_sim_time', default_value='false'),
-        #joint_state_gui,
         robot_state_publisher,
         rviz,
 

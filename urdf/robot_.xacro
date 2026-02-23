@@ -41,7 +41,7 @@
     </inertial>
     -->
     <!-- make better inertia -->
-    <xacro:inertial_box mass="10" x="${base_length}" y="${base_width}" z="${base_high}">
+    <xacro:inertial_box mass="20" x="${base_length}" y="${base_width}" z="${base_high}">
       <origin
         xyz="0 0 0" 
         rpy="0 0 0" />
