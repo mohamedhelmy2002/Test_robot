@@ -17,8 +17,8 @@
     <xacro:property name="wheel_radius" value=".08" />
     <xacro:property name="wheel_mass" value="2.5" /> 
 
-    <!-- include all the contents of example_include.xacro first. Go check it out! -->
-    <xacro:include filename="example_include.xacro" />
+    <!-- include all the contents of inertial_macros.xacro first. Go check it out! -->
+    <xacro:include filename="inertial_macros.xacro" />
     
 
   <link
@@ -341,6 +341,7 @@
   </joint>
   
   <xacro:include filename="gazebo_control.xacro" />
+  <xacro:include filename="camera.xacro" />
 
 </robot>
   
