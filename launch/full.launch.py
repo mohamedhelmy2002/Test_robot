@@ -14,7 +14,7 @@ def generate_launch_description():
 
     # Path to your package and xacro file
     pkg_path = get_package_share_directory('test_robot')
-    xacro_file = os.path.join(pkg_path, 'urdf', 'robot_.xacro')
+    xacro_file = os.path.join(pkg_path, 'urdf', 'Robot.xacro')
     robot_description = xacro.process_file(xacro_file).toxml()
     #"""
     # Start Gazebo with ROS interface

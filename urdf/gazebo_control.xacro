@@ -33,22 +33,22 @@
         <material>Gazebo/Orange</material>
         <mu1 value="3"/>
         <mu2 value="3"/>
-        <kp value="100000"/>
-        <kd value="1"/>
+        <kp value="1000000"/>
+        <kd value="10"/>
     </gazebo>
      <gazebo reference="l_wheel">
         <material>Gazebo/Blue</material>
         <mu1 value="3"/>
         <mu2 value="3"/>
-        <kp value="100000"/>
-        <kd value="1"/>
+        <kp value="1000000"/>
+        <kd value="10"/>
     </gazebo>
      <gazebo reference="r_wheel">
         <material>Gazebo/Blue</material>
         <mu1 value="3"/>
         <mu2 value="3"/>
-        <kp value="100000"/>
-        <kd value="1"/>
+        <kp value="1000000"/>
+        <kd value="10"/>
     </gazebo>
      
     <gazebo>
